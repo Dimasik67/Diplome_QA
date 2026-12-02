@@ -1,0 +1,211 @@
+{
+    "name": "ТС-053. Заполнен чекбокс статуса 'Активна'",
+    "start": 1796141323569,
+    "stop": 1796141331171,
+    "stage": "finished",
+    "description": null,
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+        {
+            "name": "Загрузка главной страницы приложения",
+            "start": 1796141328160,
+            "stop": 1796141328179,
+            "stage": "finished",
+            "description": null,
+            "descriptionHtml": null,
+            "status": "passed",
+            "statusDetails": null,
+            "steps": [],
+            "attachments": [],
+            "parameters": []
+        },
+        {
+            "name": "Проверить, отображается ли логотип приложения на главной странице",
+            "start": 1796141328180,
+            "stop": 1796141328186,
+            "stage": "finished",
+            "description": null,
+            "descriptionHtml": null,
+            "status": "passed",
+            "statusDetails": null,
+            "steps": [],
+            "attachments": [],
+            "parameters": []
+        },
+        {
+            "name": "Переход с главной страницы на страницу 'Новости' через кнопку главного меню",
+            "start": 1796141328186,
+            "stop": 1796141329023,
+            "stage": "finished",
+            "description": null,
+            "descriptionHtml": null,
+            "status": "passed",
+            "statusDetails": null,
+            "steps": [],
+            "attachments": [],
+            "parameters": []
+        },
+        {
+            "name": "Проверка перехода на страницу Новости",
+            "start": 1796141329023,
+            "stop": 1796141329031,
+            "stage": "finished",
+            "description": null,
+            "descriptionHtml": null,
+            "status": "passed",
+            "statusDetails": null,
+            "steps": [],
+            "attachments": [],
+            "parameters": []
+        },
+        {
+            "name": "Проверка кнопки редактирования новостей",
+            "start": 1796141329031,
+            "stop": 1796141329562,
+            "stage": "finished",
+            "description": null,
+            "descriptionHtml": null,
+            "status": "passed",
+            "statusDetails": null,
+            "steps": [],
+            "attachments": [],
+            "parameters": []
+        },
+        {
+            "name": "Проверка перехода на страницу редактирования новостей",
+            "start": 1796141329563,
+            "stop": 1796141329571,
+            "stage": "finished",
+            "description": null,
+            "descriptionHtml": null,
+            "status": "passed",
+            "statusDetails": null,
+            "steps": [],
+            "attachments": [],
+            "parameters": []
+        },
+        {
+            "name": "Проверка кнопки фильтрации новостей",
+            "start": 1796141329571,
+            "stop": 1796141330083,
+            "stage": "finished",
+            "description": null,
+            "descriptionHtml": null,
+            "status": "passed",
+            "statusDetails": null,
+            "steps": [],
+            "attachments": [],
+            "parameters": []
+        },
+        {
+            "name": "Открыть страницу фильтрации новостей",
+            "start": 1796141330084,
+            "stop": 1796141330092,
+            "stage": "finished",
+            "description": null,
+            "descriptionHtml": null,
+            "status": "passed",
+            "statusDetails": null,
+            "steps": [],
+            "attachments": [],
+            "parameters": []
+        },
+        {
+            "name": "Нажать на статус новости 'Не активна'",
+            "start": 1796141330093,
+            "stop": 1796141330399,
+            "stage": "finished",
+            "description": null,
+            "descriptionHtml": null,
+            "status": "passed",
+            "statusDetails": null,
+            "steps": [],
+            "attachments": [],
+            "parameters": []
+        },
+        {
+            "name": "Нажать на кнопку 'Фильтровать'",
+            "start": 1796141330400,
+            "stop": 1796141330917,
+            "stage": "finished",
+            "description": null,
+            "descriptionHtml": null,
+            "status": "passed",
+            "statusDetails": null,
+            "steps": [],
+            "attachments": [],
+            "parameters": []
+        },
+        {
+            "name": "Проверка перехода на страницу редактирования новостей",
+            "start": 1796141330918,
+            "stop": 1796141330927,
+            "stage": "finished",
+            "description": null,
+            "descriptionHtml": null,
+            "status": "passed",
+            "statusDetails": null,
+            "steps": [],
+            "attachments": [],
+            "parameters": []
+        },
+        {
+            "name": "Проверка наличия активной новости после фильтрации",
+            "start": 1796141330928,
+            "stop": 1796141330944,
+            "stage": "finished",
+            "description": null,
+            "descriptionHtml": null,
+            "status": "passed",
+            "statusDetails": null,
+            "steps": [],
+            "attachments": [],
+            "parameters": []
+        }
+    ],
+    "attachments": [],
+    "parameters": [],
+    "uuid": "6878e4e4-dd53-420a-8548-9d60793cc6b2",
+    "historyId": "15460881e1441261699f72bc51e3648",
+    "fullName": "ru.edu.qamid.fmhandroid.ui.test.FilterOnEditNewsTest.checkBoxActiveNewsTest",
+    "labels": [
+        {
+            "name": "package",
+            "value": "ru.edu.qamid.fmhandroid.ui.test"
+        },
+        {
+            "name": "testClass",
+            "value": "ru.edu.qamid.fmhandroid.ui.test.FilterOnEditNewsTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "checkBoxActiveNewsTest"
+        },
+        {
+            "name": "suite",
+            "value": "ru.edu.qamid.fmhandroid.ui.test.FilterOnEditNewsTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: androidx.test.runner.AndroidJUnitRunner(17727)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "epic",
+            "value": "Блок 7. Страница 'Панель управления'. Подпункт 7.3. Фильтрация новостей. Тестовые сценарии ТС-052 - ТС-055"
+        }
+    ]
+}

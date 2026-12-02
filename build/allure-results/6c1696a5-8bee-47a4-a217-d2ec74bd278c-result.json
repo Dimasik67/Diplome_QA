@@ -1,0 +1,107 @@
+{
+    "name": "ТС-015. Переход с главной страницы на страницу 'Новости' через главное меню",
+    "start": 1796140984685,
+    "stop": 1796140990409,
+    "stage": "finished",
+    "description": null,
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+        {
+            "name": "Загрузка главной страницы приложения",
+            "start": 1796140989318,
+            "stop": 1796140989336,
+            "stage": "finished",
+            "description": null,
+            "descriptionHtml": null,
+            "status": "passed",
+            "statusDetails": null,
+            "steps": [],
+            "attachments": [],
+            "parameters": []
+        },
+        {
+            "name": "Проверить, отображается ли логотип приложения на главной странице",
+            "start": 1796140989336,
+            "stop": 1796140989341,
+            "stage": "finished",
+            "description": null,
+            "descriptionHtml": null,
+            "status": "passed",
+            "statusDetails": null,
+            "steps": [],
+            "attachments": [],
+            "parameters": []
+        },
+        {
+            "name": "Переход с главной страницы на страницу 'Новости' через кнопку главного меню",
+            "start": 1796140989341,
+            "stop": 1796140990211,
+            "stage": "finished",
+            "description": null,
+            "descriptionHtml": null,
+            "status": "passed",
+            "statusDetails": null,
+            "steps": [],
+            "attachments": [],
+            "parameters": []
+        },
+        {
+            "name": "Проверка перехода на страницу Новости",
+            "start": 1796140990212,
+            "stop": 1796140990219,
+            "stage": "finished",
+            "description": null,
+            "descriptionHtml": null,
+            "status": "passed",
+            "statusDetails": null,
+            "steps": [],
+            "attachments": [],
+            "parameters": []
+        }
+    ],
+    "attachments": [],
+    "parameters": [],
+    "uuid": "6c1696a5-8bee-47a4-a217-d2ec74bd278c",
+    "historyId": "61980360fe00cdbe08ba2b5ebb083520",
+    "fullName": "ru.edu.qamid.fmhandroid.ui.test.AppHomePageTest.mainMenuElementNewsTest",
+    "labels": [
+        {
+            "name": "package",
+            "value": "ru.edu.qamid.fmhandroid.ui.test"
+        },
+        {
+            "name": "testClass",
+            "value": "ru.edu.qamid.fmhandroid.ui.test.AppHomePageTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "mainMenuElementNewsTest"
+        },
+        {
+            "name": "suite",
+            "value": "ru.edu.qamid.fmhandroid.ui.test.AppHomePageTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: androidx.test.runner.AndroidJUnitRunner(17727)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "epic",
+            "value": "Блок 2. Главная страница приложения. Тестовые сценарии ТС-014 - ТС-017"
+        }
+    ]
+}

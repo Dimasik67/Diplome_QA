@@ -1,0 +1,94 @@
+{
+    "name": "ТС-016. Переход на главную страницу приложения через главное меню",
+    "start": 1796141002872,
+    "stop": 1796141007674,
+    "stage": "finished",
+    "description": null,
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+        {
+            "name": "Загрузка главной страницы приложения",
+            "start": 1796141007458,
+            "stop": 1796141007476,
+            "stage": "finished",
+            "description": null,
+            "descriptionHtml": null,
+            "status": "passed",
+            "statusDetails": null,
+            "steps": [],
+            "attachments": [],
+            "parameters": []
+        },
+        {
+            "name": "Проверить, отображается ли логотип приложения на главной странице",
+            "start": 1796141007476,
+            "stop": 1796141007480,
+            "stage": "finished",
+            "description": null,
+            "descriptionHtml": null,
+            "status": "passed",
+            "statusDetails": null,
+            "steps": [],
+            "attachments": [],
+            "parameters": []
+        },
+        {
+            "name": "Переход на главную страницу приложения через главное меню",
+            "start": 1796141007481,
+            "stop": 1796141007485,
+            "stage": "finished",
+            "description": null,
+            "descriptionHtml": null,
+            "status": "passed",
+            "statusDetails": null,
+            "steps": [],
+            "attachments": [],
+            "parameters": []
+        }
+    ],
+    "attachments": [],
+    "parameters": [],
+    "uuid": "fb94a2b2-bbb6-412a-a438-60a97d1925a4",
+    "historyId": "cb190685e2337d741e7ab5156f0355c5",
+    "fullName": "ru.edu.qamid.fmhandroid.ui.test.AppHomePageTest.mainMenuElementMainPageIsNotActiveTest",
+    "labels": [
+        {
+            "name": "package",
+            "value": "ru.edu.qamid.fmhandroid.ui.test"
+        },
+        {
+            "name": "testClass",
+            "value": "ru.edu.qamid.fmhandroid.ui.test.AppHomePageTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "mainMenuElementMainPageIsNotActiveTest"
+        },
+        {
+            "name": "suite",
+            "value": "ru.edu.qamid.fmhandroid.ui.test.AppHomePageTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: androidx.test.runner.AndroidJUnitRunner(17727)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        },
+        {
+            "name": "epic",
+            "value": "Блок 2. Главная страница приложения. Тестовые сценарии ТС-014 - ТС-017"
+        }
+    ]
+}
