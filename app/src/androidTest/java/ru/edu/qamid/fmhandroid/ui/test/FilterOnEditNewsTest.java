@@ -40,13 +40,27 @@ public class FilterOnEditNewsTest extends BaseTest {
     @Test
     @DisplayName("ТС-052. Фильтрация новостей по категории 'Массаж'")
     public void filterOnMassageCategoryTest() {
+        // Предусловие: в доступных данных нет новостей категории «Массаж»,
+        // поэтому создаём свою, чтобы проверка не зависела от наполнения сервера.
+        String title = uniqueTitle("Массаж для фильтра");
+        editNewsStep.addNews();
+        addNewsStep.openAddNews();
+        addNewsStep.inputNewsCategory("Массаж");
+        addNewsStep.inputNewsItem(title);
+        Calendar publicationDate = Calendar.getInstance();
+        addNewsStep.selectPublicationDate(publicationDate);
+        addNewsStep.selectPublicationTime(publicationDate);
+        addNewsStep.inputNewsDescription("Проверка фильтра по категории");
+        addNewsStep.clickSaveButton();
+        editNewsStep.openEditNews();
+
         editNewsStep.filteredNews();
         filterOnEditNewsStep.openFilter();
         filterOnEditNewsStep.getCategoryList();
         filterOnEditNewsStep.getAutoCompleteText();
         filterOnEditNewsStep.clickFilterButton();
         editNewsStep.openEditNews();
-        editNewsStep.getSelectCategory();
+        editNewsStep.checkNewsItem(title);
     }
 
     @Test

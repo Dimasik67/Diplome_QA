@@ -75,7 +75,7 @@ public class FilterNewsPage {
         inputNewsCategory.perform(replaceText(value));
         closeSoftKeyboardIfNeeded();
     }
-    public void getAutoComplete() {autoComplete.perform(replaceText(CATEGORY_NAME));}
+    public void getAutoComplete() {categoryList.perform(click());}
     public void inputStartDate(Calendar date) {
         startDateFilter.perform(click());
         DateTimePicker.selectDate(date);

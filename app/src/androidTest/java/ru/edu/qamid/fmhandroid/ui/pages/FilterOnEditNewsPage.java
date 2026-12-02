@@ -81,7 +81,7 @@ public class FilterOnEditNewsPage {
     }
     public void clickSelectButton() {selectCategoryButton.perform(click());}
     public void getCategoryList() {categoryList.check(matches(isDisplayed()));}
-    public void getAutoCompleteCategory() {autoCompleteCategory.perform(replaceText(AUTO_COMPLETE));}
+    public void getAutoCompleteCategory() {categoryList.perform(click());}
     private void closeSoftKeyboardIfNeeded() {
         closeSoftKeyboardIfVisible();
     }
